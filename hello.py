@@ -1,0 +1,1 @@
+print("Hello AmarScript! Python is working")
